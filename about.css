@@ -1,0 +1,90 @@
+    
+    header{
+        background-color: rgb(50, 113, 51);
+        
+      }
+
+      a{
+        text-decoration: none;
+      }
+
+      li a{
+        font-size: 20px;
+        color: white;
+      }
+
+      .logo{
+        font-size: 20px;
+        color: white;
+        padding-top: 5px;
+        position: relative;
+        left: 2cm;
+        top: 0.6cm;
+      }
+
+      ul li{
+        display: inline-block;
+      }
+
+      .links{
+        display: flex;
+        justify-content: end;
+        position: relative;
+        bottom: 0.75cm;
+        right: 4cm;    
+      }
+      .fetimg img{
+        width: 300px;
+        height: 300px;
+      }
+      li a:hover{
+        color: orangered;
+        
+      }
+
+      li a:active{
+        color: black;
+        font-weight: bold;
+      }
+
+        .look{
+        display: flex;
+        column-gap: 100px;
+      }
+
+      .lookimg{
+        margin-left: 200px;
+        margin-top: 100px;
+      }
+
+      .lookcon{
+        margin-top: 80px;
+        font-size: 20px;
+        padding-right: 50px;
+      }
+
+      .lookbut{
+        padding: 20px;
+        background-color: white;
+        color: orangered;
+        border-radius: 30px;
+        font-size: 20px;
+      }
+
+        .icon{
+        margin-top: 80px;
+        text-align: center;
+       }
+
+       .para{
+        text-align: center;
+        margin-top: 60px;
+        font-size: 20px;
+       }
+
+       footer{
+        background-color: aquamarine;
+        padding-top: 50px;
+        padding-bottom: 50px;
+        margin-top: 50px;
+       }
